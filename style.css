@@ -3,8 +3,8 @@ body { margin: 0; background: #fff; color: #212121; font: 1.0625rem/1.65 Bitter,
 a { color: #c40000; }
 a:focus-visible { outline: 3px solid #c40000; outline-offset: 3px; }
 
-.banner { margin: 0; background: #d6cfd2; }
-.banner img { display: block; width: 100%; height: auto; aspect-ratio: 2.36; max-height: 65vh; object-fit: cover; }
+.banner { margin: 0; background: #000; }
+.banner img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 75vh; object-fit: cover; }
 
 .links { list-style: none; max-width: 66rem; margin: 1.5rem auto; padding: 0 1.25rem; }
 .links li { border-bottom: 1px solid #757575; }
